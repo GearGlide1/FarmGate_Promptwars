@@ -1,0 +1,10 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    // All media uploads and private inspection reads are mediated by the authenticated backend.
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

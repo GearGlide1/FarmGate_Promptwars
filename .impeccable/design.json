@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T11:30:00+05:30",
+  "title": "Design System: FarmGate",
+  "extensions": {
+    "colorMeta": {
+      "forest-green": {
+        "role": "primary",
+        "displayName": "Forest Green",
+        "canonical": "oklch(39.4% 0.098 152.5)",
+        "tonalRamp": ["#0a2916", "#0f3f22", "#14532d", "#1c6b3b", "#2d8a50", "#65b380", "#b3dfc1", "#eaf5e9"]
+      },
+      "forest-green-hover": {
+        "role": "primary",
+        "displayName": "Forest Green Deep",
+        "canonical": "oklch(32.5% 0.084 152.5)",
+        "tonalRamp": ["#071f10", "#0b2e19", "#0f3f22", "#165730", "#227343", "#529b6e", "#a2d3b3", "#e2f2e6"]
+      },
+      "harvest-yellow": {
+        "role": "secondary",
+        "displayName": "Harvest Yellow",
+        "canonical": "oklch(76.8% 0.165 76.5)",
+        "tonalRamp": ["#422b00", "#704a00", "#a67100", "#dfa000", "#f5a900", "#f9c246", "#fde093", "#fef3c7"]
+      },
+      "harvest-yellow-hover": {
+        "role": "secondary",
+        "displayName": "Harvest Gold Deep",
+        "canonical": "oklch(72.5% 0.158 76.0)",
+        "tonalRamp": ["#3b2600", "#664300", "#996700", "#c98f00", "#dfa000", "#f3ba36", "#fbd77e", "#fef0c0"]
+      },
+      "soft-green": {
+        "role": "primary",
+        "displayName": "Soft Green Surface",
+        "canonical": "oklch(95.6% 0.021 144.0)",
+        "tonalRamp": ["#18331e", "#2b5434", "#44794f", "#669e72", "#91c29b", "#bde0c3", "#ddf0e0", "#eaf5e9"]
+      },
+      "canvas-bg": {
+        "role": "neutral",
+        "displayName": "Field Paper Ground",
+        "canonical": "oklch(97.3% 0.008 138.0)",
+        "tonalRamp": ["#1c241b", "#354033", "#525f4f", "#73816f", "#9aa696", "#c2ccc0", "#e3eae1", "#f4f8f2"]
+      },
+      "surface-white": {
+        "role": "neutral",
+        "displayName": "Surface White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": ["#181a18", "#353835", "#565a56", "#7a7e7a", "#a1a5a1", "#c7cbc7", "#e8ebe8", "#ffffff"]
+      },
+      "surface-subtle": {
+        "role": "neutral",
+        "displayName": "Subtle Field Surface",
+        "canonical": "oklch(98.2% 0.004 140.0)",
+        "tonalRamp": ["#1a2119", "#343e32", "#515c4e", "#717c6e", "#97a194", "#c1c9bf", "#e5eae3", "#f8faf7"]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Charcoal Field Ink",
+        "canonical": "oklch(24.2% 0.017 151.0)",
+        "tonalRamp": ["#0d140f", "#18221b", "#2a382e", "#435348", "#65766a", "#92a296", "#c6d1c9", "#edf2ee"]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Muted Sage Ink",
+        "canonical": "oklch(54.3% 0.020 150.0)",
+        "tonalRamp": ["#1d241f", "#333d36", "#4b574f", "#66736a", "#839087", "#a8b3ab", "#d2dad4", "#eff3f0"]
+      },
+      "border-subtle": {
+        "role": "neutral",
+        "displayName": "Soft Sage Border",
+        "canonical": "oklch(92.0% 0.014 142.0)",
+        "tonalRamp": ["#202920", "#3a463a", "#566455", "#768475", "#99a698", "#bfc9be", "#dfe7DD", "#f3f6f2"]
+      },
+      "semantic-success": {
+        "role": "semantic",
+        "displayName": "Verified Crop Green",
+        "canonical": "oklch(52.3% 0.142 147.0)",
+        "tonalRamp": ["#0a2f17", "#0e4d25", "#15803d", "#1e9b4d", "#3db567", "#78cf95", "#bae9c9", "#e9faef"]
+      },
+      "semantic-warning": {
+        "role": "semantic",
+        "displayName": "Hub Notice Amber",
+        "canonical": "oklch(54.8% 0.145 64.0)",
+        "tonalRamp": ["#3b1902", "#682e05", "#92400e", "#b45309", "#d97706", "#f59e0b", "#fcd34d", "#fef3c7"]
+      },
+      "semantic-error": {
+        "role": "semantic",
+        "displayName": "Alert Crimson",
+        "canonical": "oklch(48.5% 0.184 25.0)",
+        "tonalRamp": ["#3d0808", "#6b0e0e", "#991b1b", "#b91c1c", "#dc2626", "#ef4444", "#fca5a5", "#fee2e2"]
+      },
+      "warning-tint": {
+        "role": "semantic",
+        "displayName": "Warm Notice Tint",
+        "canonical": "oklch(96.2% 0.059 95.6)",
+        "tonalRamp": ["#4a3204", "#78530b", "#a87616", "#d49926", "#f2ba49", "#fae092", "#fef3c7", "#fffbeb"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Welcome screen headline and compact hero prompt." },
+      "headline": { "displayName": "Headline", "purpose": "Section headers and page titles." },
+      "title": { "displayName": "Title", "purpose": "Card headings and sidebar panel headers." },
+      "body": { "displayName": "Body", "purpose": "General UI text, descriptions, and form values." },
+      "label": { "displayName": "Label", "purpose": "Buttons, persistent form labels, nav links, and chips." },
+      "price": { "displayName": "Price", "purpose": "Per-kilogram rates and total financial figures." }
+    },
+    "shadows": [
+      { "name": "card-hover", "value": "0 2px 8px rgba(20, 83, 45, 0.08)", "purpose": "Subtle pointer hover elevation on marketplace cards." },
+      { "name": "modal-elevation", "value": "0 12px 32px rgba(24, 34, 27, 0.16)", "purpose": "Dialogs and voice-recording modal overlays." }
+    ],
+    "motion": [
+      { "name": "ease-standard", "value": "cubic-bezier(0.2, 0, 0, 1)", "purpose": "150–200ms transitions on buttons, chips, and dialogs." },
+      { "name": "duration-fast", "value": "150ms", "purpose": "Button press, chip selection, and focus transitions." },
+      { "name": "duration-ui", "value": "200ms", "purpose": "Modal open/close and state feedback reveals." }
+    ],
+    "breakpoints": [
+      { "name": "xs", "value": "360px" },
+      { "name": "sm", "value": "430px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" },
+      { "name": "2xl", "value": "1440px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main transactional CTA across farmer, buyer, and hub flows.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\"><span>ऑफर दें</span><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 20px; border-radius: 8px; border: none; background-color: #14532D; color: #FFFFFF; font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif; font-size: 16px; font-weight: 600; line-height: 1.25; cursor: pointer; transition: background-color 150ms cubic-bezier(0.2, 0, 0, 1), transform 150ms cubic-bezier(0.2, 0, 0, 1); } .ds-btn-primary:hover { background-color: #0F3F22; } .ds-btn-primary:active { transform: scale(0.99); } .ds-btn-primary:focus-visible { outline: 2px solid #14532D; outline-offset: 2px; }"
+    },
+    {
+      "name": "Harvest Hero Button",
+      "kind": "button",
+      "refersTo": "button-harvest",
+      "description": "High-priority farmer sell CTA using harvest yellow with dark ink.",
+      "html": "<button class=\"ds-btn-harvest\" type=\"button\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14\"/><path d=\"M5 12h14\"/></svg><span>फसल बेचें</span></button>",
+      "css": ".ds-btn-harvest { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 24px; border-radius: 10px; border: none; background-color: #F5A900; color: #18221B; font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif; font-size: 16px; font-weight: 700; line-height: 1.25; cursor: pointer; transition: background-color 150ms cubic-bezier(0.2, 0, 0, 1), transform 150ms cubic-bezier(0.2, 0, 0, 1); } .ds-btn-harvest:hover { background-color: #DFA000; } .ds-btn-harvest:active { transform: scale(0.99); } .ds-btn-harvest:focus-visible { outline: 2px solid #18221B; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Outlined Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary actions such as voice entry, demo account, or view hub.",
+      "html": "<button class=\"ds-btn-secondary\" type=\"button\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><line x1=\"12\" x2=\"12\" y1=\"19\" y2=\"22\"/></svg><span>बोलकर बेचें</span></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 20px; border-radius: 8px; border: 1px solid #DFE7DD; background-color: #FFFFFF; color: #18221B; font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif; font-size: 16px; font-weight: 600; line-height: 1.25; cursor: pointer; transition: background-color 150ms cubic-bezier(0.2, 0, 0, 1), border-color 150ms cubic-bezier(0.2, 0, 0, 1); } .ds-btn-secondary:hover { background-color: #F8FAF7; border-color: #14532D; } .ds-btn-secondary:active { transform: scale(0.99); } .ds-btn-secondary:focus-visible { outline: 2px solid #14532D; outline-offset: 2px; }"
+    },
+    {
+      "name": "Category Filter Chip",
+      "kind": "chip",
+      "refersTo": "chip-category",
+      "description": "Produce category pill with active Soft Green selection state.",
+      "html": "<div class=\"ds-chip-row\"><button class=\"ds-chip-category ds-chip-selected\" type=\"button\" aria-pressed=\"true\">सभी</button><button class=\"ds-chip-category\" type=\"button\" aria-pressed=\"false\">प्याज</button></div>",
+      "css": ".ds-chip-row { display: inline-flex; gap: 8px; } .ds-chip-category { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 8px 16px; border-radius: 9999px; border: 1px solid #DFE7DD; background-color: #FFFFFF; color: #18221B; font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: background-color 150ms cubic-bezier(0.2, 0, 0, 1), border-color 150ms cubic-bezier(0.2, 0, 0, 1); } .ds-chip-category:hover { border-color: #14532D; background-color: #F8FAF7; } .ds-chip-selected { background-color: #EAF5E9; border-color: #14532D; color: #14532D; } .ds-chip-category:focus-visible { outline: 2px solid #14532D; outline-offset: 2px; }"
+    },
+    {
+      "name": "Phone Number Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Mobile input with fixed +91 country code prefix and persistent label.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field-label\" for=\"ds-phone\">मोबाइल नंबर</label><div class=\"ds-input-group\"><span class=\"ds-input-prefix\">+91</span><input id=\"ds-phone\" class=\"ds-input-control\" type=\"tel\" placeholder=\"अपना मोबाइल नंबर डालें\" /></div></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif; } .ds-field-label { font-size: 14px; font-weight: 600; color: #18221B; } .ds-input-group { display: flex; align-items: stretch; min-height: 48px; border-radius: 8px; border: 1px solid #DFE7DD; background-color: #FFFFFF; overflow: hidden; transition: border-color 150ms ease, box-shadow 150ms ease; } .ds-input-group:focus-within { border-color: #14532D; box-shadow: 0 0 0 3px rgba(20, 83, 45, 0.14); } .ds-input-prefix { display: inline-flex; align-items: center; padding: 0 14px; background-color: #F8FAF7; border-right: 1px solid #DFE7DD; font-size: 15px; font-weight: 600; color: #18221B; } .ds-input-control { flex: 1; border: none; padding: 12px 14px; font-size: 16px; color: #18221B; background: transparent; outline: none; } .ds-input-control::placeholder { color: #66736A; }"
+    },
+    {
+      "name": "Buyer Requirement Card",
+      "kind": "card",
+      "refersTo": "card-marketplace",
+      "description": "Compact bulk demand card with crop title, quantity, buyer, deadline, price/kg, and single CTA.",
+      "html": "<article class=\"ds-card-req\"><div class=\"ds-card-media\">प्याज · 500 किलो</div><div class=\"ds-card-body\"><h3 class=\"ds-card-title\">प्याज</h3><p class=\"ds-card-meta\">500 किलो चाहिए · Green Valley Society</p><p class=\"ds-card-meta\">पटना · 3 दिनों में</p><p class=\"ds-card-price\">₹22 / किलो</p><button class=\"ds-card-cta\" type=\"button\">ऑफर दें →</button></div></article>",
+      "css": ".ds-card-req { width: 240px; border-radius: 12px; border: 1px solid #DFE7DD; background-color: #FFFFFF; overflow: hidden; font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif; transition: box-shadow 150ms ease, border-color 150ms ease; } .ds-card-req:hover { box-shadow: 0 2px 8px rgba(20, 83, 45, 0.08); border-color: #B9CCB6; } .ds-card-media { height: 120px; margin: 10px 10px 0; border-radius: 8px; background-color: #EAF5E9; color: #14532D; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 14px; } .ds-card-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px; } .ds-card-title { margin: 0; font-size: 18px; font-weight: 700; color: #18221B; } .ds-card-meta { margin: 0; font-size: 13px; color: #66736A; line-height: 1.4; } .ds-card-price { margin: 4px 0; font-size: 22px; font-weight: 700; color: #14532D; font-variant-numeric: tabular-nums; } .ds-card-cta { min-height: 48px; width: 100%; border: none; border-radius: 8px; background-color: #14532D; color: #FFFFFF; font-size: 15px; font-weight: 600; cursor: pointer; } .ds-card-cta:hover { background-color: #0F3F22; }"
+    },
+    {
+      "name": "Top Navigation Bar",
+      "kind": "nav",
+      "refersTo": "header-nav",
+      "description": "Single-row 72px header with FarmGate wordmark, inline links, and language switch.",
+      "html": "<header class=\"ds-nav-bar\"><div class=\"ds-nav-brand\"><span class=\"ds-brand-farm\">Farm</span><span class=\"ds-brand-gate\">Gate</span></div><nav class=\"ds-nav-links\"><a class=\"ds-nav-link ds-nav-active\" href=\"#\">होम</a><a class=\"ds-nav-link\" href=\"#\">बाज़ार</a><a class=\"ds-nav-link\" href=\"#\">मेरी फसलें</a><a class=\"ds-nav-link\" href=\"#\">मेरे ऑर्डर</a></nav><span class=\"ds-lang-pill\">हिंदी / English</span></header>",
+      "css": ".ds-nav-bar { display: flex; align-items: center; justify-content: space-between; height: 72px; padding: 0 24px; background-color: #FFFFFF; border-bottom: 1px solid #DFE7DD; font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif; } .ds-nav-brand { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; } .ds-brand-farm { color: #14532D; } .ds-brand-gate { color: #F5A900; } .ds-nav-links { display: flex; align-items: center; gap: 24px; height: 100%; } .ds-nav-link { display: inline-flex; align-items: center; height: 100%; text-decoration: none; color: #66736A; font-size: 15px; font-weight: 600; border-bottom: 2px solid transparent; transition: color 150ms ease; } .ds-nav-link:hover { color: #18221B; } .ds-nav-active { color: #14532D; border-bottom-color: #14532D; } .ds-lang-pill { padding: 6px 12px; border-radius: 9999px; border: 1px solid #DFE7DD; font-size: 13px; font-weight: 600; color: #18221B; }"
+    },
+    {
+      "name": "Order Hub Progress Stepper",
+      "kind": "custom",
+      "refersTo": "card-marketplace",
+      "description": "Compact 4-milestone active order stepper with explicit text labels and checkmark indicator.",
+      "html": "<div class=\"ds-stepper\"><div class=\"ds-step ds-step-done\"><span class=\"ds-step-dot\">✓</span><span class=\"ds-step-text\">ऑर्डर पक्का</span></div><div class=\"ds-step\"><span class=\"ds-step-dot\">2</span><span class=\"ds-step-text\">हब पर पहुँचा</span></div><div class=\"ds-step\"><span class=\"ds-step-dot\">3</span><span class=\"ds-step-text\">डिलीवरी</span></div><div class=\"ds-step\"><span class=\"ds-step-dot\">4</span><span class=\"ds-step-text\">भुगतान</span></div></div>",
+      "css": ".ds-stepper { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 12px; background-color: #FFFFFF; border: 1px solid #DFE7DD; border-radius: 12px; font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif; } .ds-step { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; } .ds-step-dot { width: 26px; height: 26px; border-radius: 9999px; border: 1.5px solid #DFE7DD; background-color: #FFFFFF; color: #66736A; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; } .ds-step-done .ds-step-dot { background-color: #15803D; border-color: #15803D; color: #FFFFFF; } .ds-step-text { font-size: 12px; font-weight: 600; color: #66736A; } .ds-step-done .ds-step-text { color: #14532D; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Trusted Harvest Gateway",
+    "overview": "FarmGate translates the speed, photography-led scannability, and unmistakable action hierarchy of modern Indian quick-commerce into an agricultural bulk-trade marketplace grounded in Patna's mandi and harvest reality. Grounded in the official FarmGate identity (asset/FarmGate Logo) and established reference screens (asset/Design/HomePage.png and asset/Design/Farmer's_Dashboard.png), every surface balances two clear priorities: a farmer on a budget Android smartphone must understand what to do within five seconds, while institutional buyers and hub operators get crisp, transparent figures with zero visual clutter.\n\nRather than feeling like a government portal, generic B2B SaaS analytics dashboard, or purple-toned retail app, the interface rests on a calm field-tinted paper ground (#F4F8F2) with crisp white transactional cards (#FFFFFF) bounded by quiet sage-gray borders (#DFE7DD). Deep Forest Green (#14532D) anchors primary transactional commitments and pricing, while Harvest Yellow (#F5A900) is reserved strictly for high-priority entry actions such as + फसल बेचें and selected brand highlights—always paired with deep charcoal-green ink (#18221B) for maximum outdoor legibility.",
+    "keyCharacteristics": [
+      "Mobile-first 48px minimum interactive controls built for rapid thumb tapping on budget Android Chrome browsers.",
+      "Honest produce photography framed cleanly in 12px-radius cards without discount badges, countdowns, or retail cart chrome.",
+      "Bilingual Hindi-first (Noto Sans Devanagari) and English (Plus Jakarta Sans) typography with generous Devanagari line height (1.35–1.55).",
+      "Flat structural hierarchy driven by 1px solid #DFE7DD borders, clean whitespace, and clear separation between per-kg rate and total order value."
+    ],
+    "rules": [
+      {
+        "name": "The Grounded Contrast Rule",
+        "body": "Never render Harvest Yellow (#F5A900) text on white (#FFFFFF) or light green (#F4F8F2) backgrounds; Harvest Yellow backgrounds must always carry Ink Primary (#18221B) text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Restrained Signal Rule",
+        "body": "Semantic colors communicate verified transaction states only—never use colorful status pills as decoration or fill more than one primary accent region per viewport.",
+        "section": "colors"
+      },
+      {
+        "name": "The Price-vs-Total Rule",
+        "body": "Per-kilogram rate (₹23 / किलो) and total produce/payable value (₹11,500) must never share the same row without distinct labels, and farm-to-hub transport exclusions must be stated inline wherever a total appears.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Cards, inputs, and navigation panels have zero resting shadow; depth is reserved for interactive hover states and modal overlays.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve asset/FarmGate Logo proportions and colors (#14532D + #F5A900) and switch to a clean compact lockup at < 640px.",
+      "Do enforce min-height: 48px on every primary button, category chip, role selector, and form control.",
+      "Do pair every status indicator and price calculation with clear Hindi/English text labels and explicit unit formatting (₹23 / किलो, 500 किलो).",
+      "Do label all benchmark market prices, simulated settlements, and simulated dispatch routes clearly as estimates or demonstration data.",
+      "Do keep farmer and buyer dashboards action-oriented with real produce photos and immediate transaction CTAs."
+    ],
+    "donts": [
+      "Don't place cards inside cards, add decorative gradients, glassmorphism, dark mode, or purple-blue AI branding.",
+      "Don't render yellow text on white or light backgrounds, or use sparkle icons to decorate AI features.",
+      "Don't add grocery cart animations, discount badges, countdown timers, star ratings, weather widgets, or KPI analytics charts to farmer/buyer homepages.",
+      "Don't add a persistent global search bar to the top header or split navigation into two stacked bars.",
+      "Don't auto-publish Gemini voice extractions or claim photo inspection certifies pesticide/chemical food safety."
+    ]
+  }
+}
